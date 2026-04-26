@@ -1,0 +1,46 @@
+# --- ESP-IDF 编译产物 ---
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults.bak
+
+# --- Python 虚拟环境与缓存 ---
+.python-version
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- 编辑器/IDE 相关 ---
+.vscode/
+# 如果你想分享 VSCode 的任务配置，可以取消注释下面这行
+# !.vscode/tasks.json
+# !.vscode/launch.json
+# !.vscode/extensions.json
+# !.vscode/settings.json
+
+.idea/
+*.swp
+*.bak
+*~
+.DS_Store
+
+# --- 编译缓存与索引 ---
+.cache/
+compile_commands.json
+
+# --- 库与依赖 ---
+# 如果你使用 managed_components (ESP Component Registry)
+managed_components/
+dependencies.lock
+
+# --- 私密信息 (如果你在项目里放了证书或密钥) ---
+*.pem
+*.bin
+# 排除自定义的分区表生成的二进制文件
+partition_table/*.bin
